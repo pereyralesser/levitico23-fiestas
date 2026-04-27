@@ -1,0 +1,1941 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LEVÍTICO 23 — Las Fiestas de Jehová</title>
+  <meta name="description" content="Las siete fiestas de Jehová en Levítico 23: un calendario sagrado, profético y eterno. Estudio dispensacionalista completo." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;600;700;900&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Fira+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    /* ============================================================
+       CSS VARIABLES — PALETA AZUL / NARANJA / CELESTE
+    ============================================================ */
+    :root {
+      --azul-noche:    #0A1628;
+      --azul-profundo: #0D2149;
+      --azul-real:     #1A3A7A;
+      --azul-medio:    #1E4DB7;
+      --azul-vivo:     #2563EB;
+      --celeste:       #38BDF8;
+      --celeste-suave: #7DD3FC;
+      --celeste-palido:#BAE6FD;
+      --naranja:       #F97316;
+      --naranja-fuego: #EA580C;
+      --naranja-oro:   #FB923C;
+      --blanco:        #F8FAFF;
+      --blanco-suave:  #E2EAF8;
+      --gris-azul:     #8CA0C8;
+      --negro:         #050D1A;
+
+      --font-title: 'Cinzel Decorative', serif;
+      --font-sub:   'Cinzel', serif;
+      --font-body:  'Crimson Pro', Georgia, serif;
+      --font-mono:  'Fira Mono', 'Courier New', monospace;
+
+      --sombra-azul: 0 8px 40px rgba(37,99,235,0.35);
+      --sombra-naranja: 0 4px 24px rgba(249,115,22,0.45);
+      --transicion: 0.32s cubic-bezier(0.4,0,0.2,1);
+    }
+
+    /* ============================================================ RESET */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 17px; }
+    body {
+      background: var(--azul-noche);
+      color: var(--blanco-suave);
+      font-family: var(--font-body);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    /* ============================================================ TEXTURE OVERLAY */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image:
+        radial-gradient(ellipse at 20% 10%, rgba(37,99,235,0.12) 0%, transparent 60%),
+        radial-gradient(ellipse at 80% 90%, rgba(249,115,22,0.07) 0%, transparent 60%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='4'%3E%3Crect width='1' height='1' fill='%23ffffff06'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* ============================================================ SCROLLBAR */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: var(--azul-profundo); }
+    ::-webkit-scrollbar-thumb { background: var(--azul-medio); border-radius: 3px; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--naranja); }
+
+    /* ============================================================ NAV */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      background: rgba(10, 22, 40, 0.92);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(56, 189, 248, 0.15);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 40px;
+      height: 60px;
+    }
+    .nav-logo {
+      font-family: var(--font-sub);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--celeste);
+      letter-spacing: 4px;
+      text-decoration: none;
+    }
+    .nav-logo span { color: var(--naranja); }
+    .nav-links {
+      display: flex;
+      gap: 8px;
+      list-style: none;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--gris-azul);
+      text-decoration: none;
+      padding: 4px 10px;
+      border-radius: 3px;
+      transition: var(--transicion);
+    }
+    .nav-links a:hover {
+      color: var(--celeste);
+      background: rgba(56, 189, 248, 0.1);
+    }
+
+    /* ============================================================ HERO */
+    #hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 80px 24px 60px;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse at 50% 40%, rgba(26,58,122,0.7) 0%, transparent 70%),
+        linear-gradient(180deg, var(--azul-noche) 0%, var(--azul-profundo) 100%);
+      z-index: 0;
+    }
+    /* Menorah SVG decorativo */
+    .hero-menorah {
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      width: min(600px, 90vw);
+      opacity: 0.04;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .hero-content { position: relative; z-index: 1; max-width: 900px; }
+    .hero-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 6px;
+      color: var(--naranja);
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      animation: fadeUp 0.8s 0.2s both;
+    }
+    .hero-title {
+      font-family: var(--font-title);
+      font-size: clamp(2.8rem, 8vw, 6rem);
+      font-weight: 900;
+      color: var(--blanco);
+      line-height: 1.05;
+      margin-bottom: 12px;
+      animation: fadeUp 0.8s 0.35s both;
+    }
+    .hero-title .accent { color: var(--celeste); }
+    .hero-num {
+      font-family: var(--font-sub);
+      font-size: clamp(4rem, 14vw, 11rem);
+      font-weight: 900;
+      color: transparent;
+      -webkit-text-stroke: 2px rgba(56,189,248,0.18);
+      line-height: 1;
+      margin: -8px 0 8px;
+      animation: fadeUp 0.8s 0.4s both;
+      user-select: none;
+    }
+    .hero-subtitle {
+      font-family: var(--font-sub);
+      font-size: clamp(0.9rem, 2.5vw, 1.25rem);
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      color: var(--celeste-suave);
+      margin-bottom: 32px;
+      animation: fadeUp 0.8s 0.5s both;
+    }
+    .hero-verse {
+      font-family: var(--font-body);
+      font-size: clamp(1rem, 2.5vw, 1.2rem);
+      font-style: italic;
+      color: var(--blanco-suave);
+      opacity: 0.85;
+      max-width: 640px;
+      margin: 0 auto 16px;
+      animation: fadeUp 0.8s 0.6s both;
+    }
+    .hero-verse-ref {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--naranja);
+      letter-spacing: 3px;
+      margin-bottom: 48px;
+      animation: fadeUp 0.8s 0.65s both;
+    }
+    .hero-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--naranja);
+      color: var(--blanco);
+      font-family: var(--font-sub);
+      font-weight: 700;
+      font-size: 0.8rem;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      padding: 16px 40px;
+      border-radius: 2px;
+      text-decoration: none;
+      transition: var(--transicion);
+      box-shadow: var(--sombra-naranja);
+      animation: fadeUp 0.8s 0.75s both;
+    }
+    .hero-cta:hover {
+      background: var(--naranja-fuego);
+      transform: translateY(-3px);
+      box-shadow: 0 8px 32px rgba(249,115,22,0.6);
+    }
+    .hero-scroll {
+      position: absolute;
+      bottom: 32px; left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      color: var(--gris-azul);
+      font-family: var(--font-mono);
+      font-size: 0.6rem;
+      letter-spacing: 3px;
+      animation: fadeUp 1s 1.2s both;
+    }
+    .scroll-line {
+      width: 1px;
+      height: 40px;
+      background: linear-gradient(to bottom, var(--gris-azul), transparent);
+      animation: scrollPulse 2s ease-in-out infinite;
+    }
+
+    /* ============================================================ CALENDAR STRIP */
+    .calendar-strip {
+      position: relative;
+      background: var(--azul-profundo);
+      border-top: 1px solid rgba(56,189,248,0.12);
+      border-bottom: 1px solid rgba(56,189,248,0.12);
+      padding: 48px 24px;
+      overflow: hidden;
+    }
+    .calendar-strip::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(37,99,235,0.08), transparent 30%, transparent 70%, rgba(249,115,22,0.06));
+      pointer-events: none;
+    }
+    .strip-label {
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      letter-spacing: 5px;
+      color: var(--naranja);
+      text-align: center;
+      margin-bottom: 32px;
+    }
+    .timeline {
+      display: flex;
+      align-items: flex-start;
+      gap: 0;
+      max-width: 1100px;
+      margin: 0 auto;
+      position: relative;
+    }
+    .timeline::before {
+      content: '';
+      position: absolute;
+      top: 36px; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg,
+        var(--azul-vivo) 0%,
+        var(--celeste) 57%,
+        rgba(56,189,248,0.2) 57%,
+        rgba(56,189,248,0.2) 72%,
+        var(--naranja) 72%,
+        var(--naranja) 100%);
+    }
+    .tl-item {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: var(--transicion);
+    }
+    .tl-item:hover { transform: translateY(-4px); }
+    .tl-dot {
+      width: 16px; height: 16px;
+      border-radius: 50%;
+      border: 2px solid currentColor;
+      background: var(--azul-profundo);
+      position: relative;
+      z-index: 1;
+      transition: var(--transicion);
+    }
+    .tl-item:hover .tl-dot {
+      transform: scale(1.4);
+      box-shadow: 0 0 12px currentColor;
+    }
+    .tl-item.primavera { color: var(--azul-vivo); }
+    .tl-item.intervalo { color: rgba(56,189,248,0.3); }
+    .tl-item.otono { color: var(--naranja); }
+    .tl-num {
+      font-family: var(--font-sub);
+      font-size: 1.4rem;
+      font-weight: 900;
+      line-height: 1;
+    }
+    .tl-name {
+      font-family: var(--font-mono);
+      font-size: 0.55rem;
+      letter-spacing: 1.5px;
+      text-align: center;
+      line-height: 1.3;
+    }
+    .tl-season {
+      font-size: 0.5rem;
+      opacity: 0.6;
+    }
+    .strip-legend {
+      display: flex;
+      justify-content: center;
+      gap: 32px;
+      margin-top: 32px;
+    }
+    .legend-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 0.6rem;
+      letter-spacing: 2px;
+    }
+    .legend-dot {
+      width: 10px; height: 10px;
+      border-radius: 50%;
+    }
+
+    /* ============================================================ SECTIONS GENERAL */
+    section {
+      position: relative;
+      padding: 100px 24px;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .container-wide {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .section-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      color: var(--naranja);
+      margin-bottom: 16px;
+    }
+    .section-title {
+      font-family: var(--font-title);
+      font-size: clamp(1.8rem, 5vw, 3rem);
+      font-weight: 700;
+      color: var(--blanco);
+      margin-bottom: 24px;
+      line-height: 1.15;
+    }
+    .section-title .celeste { color: var(--celeste); }
+    .section-divider {
+      width: 60px; height: 3px;
+      background: linear-gradient(90deg, var(--naranja), var(--celeste));
+      margin-bottom: 40px;
+      border-radius: 2px;
+    }
+    p { margin-bottom: 1.2em; color: var(--blanco-suave); font-size: 1.05rem; }
+
+    /* ============================================================ VERSE BLOCKS */
+    .verse-block {
+      background: rgba(26,58,122,0.25);
+      border-left: 3px solid var(--celeste);
+      border-radius: 0 6px 6px 0;
+      padding: 18px 24px;
+      margin: 24px 0;
+      cursor: pointer;
+      transition: var(--transicion);
+      position: relative;
+      overflow: hidden;
+    }
+    .verse-block::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(56,189,248,0.05), transparent);
+      opacity: 0;
+      transition: var(--transicion);
+    }
+    .verse-block:hover::before { opacity: 1; }
+    .verse-block:hover {
+      border-left-color: var(--naranja);
+      transform: translateX(4px);
+      box-shadow: 0 4px 24px rgba(56,189,248,0.15);
+    }
+    .verse-ref {
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      letter-spacing: 3px;
+      color: var(--celeste);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .verse-ref::after {
+      content: '↗';
+      font-size: 0.75rem;
+      opacity: 0.5;
+      transition: var(--transicion);
+    }
+    .verse-block:hover .verse-ref::after { opacity: 1; color: var(--naranja); }
+    .verse-text {
+      font-family: var(--font-body);
+      font-size: 1.05rem;
+      font-style: italic;
+      color: var(--blanco-suave);
+      line-height: 1.65;
+    }
+    .verse-click-hint {
+      font-family: var(--font-mono);
+      font-size: 0.55rem;
+      letter-spacing: 2px;
+      color: var(--naranja);
+      opacity: 0;
+      transition: var(--transicion);
+      margin-top: 8px;
+    }
+    .verse-block:hover .verse-click-hint { opacity: 0.7; }
+
+    /* inline verse links */
+    a.vref {
+      color: var(--celeste);
+      font-family: var(--font-sub);
+      font-size: 0.82em;
+      font-weight: 600;
+      text-decoration: none;
+      border-bottom: 1px dotted rgba(56,189,248,0.4);
+      transition: var(--transicion);
+      padding: 0 1px;
+    }
+    a.vref:hover {
+      color: var(--naranja);
+      border-bottom-color: var(--naranja);
+    }
+
+    /* ============================================================ INTRO SECTION */
+    #intro { background: var(--azul-noche); }
+    .intro-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: start;
+    }
+    .intro-stat-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .stat-card {
+      background: rgba(26,58,122,0.2);
+      border: 1px solid rgba(56,189,248,0.12);
+      border-radius: 8px;
+      padding: 24px;
+      text-align: center;
+      transition: var(--transicion);
+    }
+    .stat-card:hover {
+      border-color: var(--celeste);
+      box-shadow: var(--sombra-azul);
+    }
+    .stat-num {
+      font-family: var(--font-title);
+      font-size: 2.5rem;
+      font-weight: 900;
+      color: var(--celeste);
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+    .stat-label {
+      font-family: var(--font-mono);
+      font-size: 0.6rem;
+      letter-spacing: 3px;
+      color: var(--gris-azul);
+    }
+    .key-term {
+      display: inline-block;
+      background: rgba(249,115,22,0.15);
+      border: 1px solid rgba(249,115,22,0.3);
+      color: var(--naranja-oro);
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      padding: 4px 12px;
+      border-radius: 3px;
+      margin: 4px 4px 4px 0;
+    }
+    .heb-term {
+      font-family: var(--font-body);
+      font-style: italic;
+      color: var(--celeste-suave);
+    }
+
+    /* ============================================================ FEAST CARDS */
+    #fiestas { background: linear-gradient(180deg, var(--azul-noche), var(--azul-profundo)); }
+    .feast-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 2px;
+      margin-top: 48px;
+    }
+    .feast-card {
+      background: var(--azul-profundo);
+      padding: 0;
+      border: 1px solid rgba(56,189,248,0.08);
+      overflow: hidden;
+      transition: var(--transicion);
+      cursor: pointer;
+      text-decoration: none;
+      display: block;
+    }
+    .feast-card:hover {
+      border-color: var(--celeste);
+      transform: translateY(-4px);
+      box-shadow: var(--sombra-azul);
+      z-index: 2;
+    }
+    .feast-card-header {
+      padding: 28px 28px 20px;
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+    }
+    .feast-num-badge {
+      width: 52px; height: 52px;
+      min-width: 52px;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-title);
+      font-size: 1.4rem;
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+    .badge-primavera { background: rgba(37,99,235,0.2); color: var(--celeste); border: 1px solid rgba(37,99,235,0.3); }
+    .badge-otono { background: rgba(249,115,22,0.15); color: var(--naranja); border: 1px solid rgba(249,115,22,0.3); }
+    .badge-intervalo { background: rgba(56,189,248,0.08); color: var(--gris-azul); border: 1px solid rgba(56,189,248,0.15); }
+    .feast-card-meta { flex: 1; }
+    .feast-card-season {
+      font-family: var(--font-mono);
+      font-size: 0.55rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .season-primavera { color: var(--azul-vivo); }
+    .season-otono { color: var(--naranja); }
+    .season-intervalo { color: var(--gris-azul); }
+    .feast-card-name {
+      font-family: var(--font-sub);
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--blanco);
+      line-height: 1.2;
+      margin-bottom: 4px;
+    }
+    .feast-card-heb {
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      color: var(--gris-azul);
+    }
+    .feast-card-body {
+      padding: 0 28px 28px;
+    }
+    .feast-card-desc {
+      font-size: 0.95rem;
+      color: var(--blanco-suave);
+      opacity: 0.8;
+      margin-bottom: 16px;
+      line-height: 1.6;
+    }
+    .feast-card-ref {
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      letter-spacing: 2px;
+      color: var(--naranja);
+    }
+    .feast-card-arrow {
+      float: right;
+      font-size: 1rem;
+      color: var(--gris-azul);
+      transition: var(--transicion);
+    }
+    .feast-card:hover .feast-card-arrow { color: var(--celeste); transform: translateX(4px); }
+
+    /* ============================================================ INDIVIDUAL FEAST SECTIONS */
+    .feast-section {
+      background: var(--azul-noche);
+      border-top: 1px solid rgba(56,189,248,0.08);
+    }
+    .feast-section:nth-child(even) {
+      background: linear-gradient(180deg, var(--azul-profundo), var(--azul-noche));
+    }
+    .feast-header-band {
+      background: linear-gradient(90deg, rgba(26,58,122,0.6), transparent);
+      border-left: 4px solid var(--celeste);
+      padding: 32px 40px;
+      margin-bottom: 48px;
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+    .feast-header-band.otono {
+      border-left-color: var(--naranja);
+      background: linear-gradient(90deg, rgba(234,88,12,0.12), transparent);
+    }
+    .feast-big-num {
+      font-family: var(--font-title);
+      font-size: 4rem;
+      font-weight: 900;
+      line-height: 1;
+      opacity: 0.4;
+    }
+    .feast-big-num.primavera-color { color: var(--celeste); }
+    .feast-big-num.otono-color { color: var(--naranja); }
+    .feast-header-text {}
+    .feast-header-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      letter-spacing: 4px;
+      color: var(--naranja);
+      margin-bottom: 8px;
+    }
+    .feast-header-title {
+      font-family: var(--font-title);
+      font-size: clamp(1.6rem, 4vw, 2.5rem);
+      font-weight: 700;
+      color: var(--blanco);
+      margin-bottom: 6px;
+    }
+    .feast-header-sub {
+      font-family: var(--font-sub);
+      font-size: 1rem;
+      color: var(--gris-azul);
+      letter-spacing: 2px;
+    }
+
+    /* 3-column content */
+    .feast-columns {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 32px;
+      margin-top: 40px;
+    }
+    .feast-col-title {
+      font-family: var(--font-sub);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--celeste);
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid rgba(56,189,248,0.2);
+    }
+    .feast-col-title.naranja { color: var(--naranja); border-bottom-color: rgba(249,115,22,0.3); }
+    .feast-col p { font-size: 0.97rem; }
+
+    /* prophetic badge */
+    .prophecy-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(249,115,22,0.12);
+      border: 1px solid rgba(249,115,22,0.3);
+      border-radius: 4px;
+      padding: 8px 16px;
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      letter-spacing: 2px;
+      color: var(--naranja-oro);
+      margin: 16px 0;
+    }
+    .prophecy-badge .icon { font-size: 1rem; }
+
+    /* lesson list */
+    .lesson-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 8px;
+    }
+    .lesson-list li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      font-size: 0.95rem;
+      color: var(--blanco-suave);
+      line-height: 1.55;
+    }
+    .lesson-list li::before {
+      content: '✦';
+      color: var(--naranja);
+      font-size: 0.65rem;
+      margin-top: 5px;
+      flex-shrink: 0;
+    }
+
+    /* ============================================================ INTERVAL SECTION */
+    #intervalo {
+      background: linear-gradient(180deg, var(--azul-profundo), var(--azul-noche));
+    }
+    .interval-box {
+      background: rgba(26,58,122,0.15);
+      border: 1px solid rgba(56,189,248,0.15);
+      border-radius: 12px;
+      padding: 48px;
+      position: relative;
+      overflow: hidden;
+    }
+    .interval-box::before {
+      content: '⋯';
+      position: absolute;
+      font-size: 8rem;
+      color: rgba(56,189,248,0.04);
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      letter-spacing: 24px;
+      pointer-events: none;
+    }
+    .interval-timeline {
+      display: flex;
+      align-items: center;
+      gap: 0;
+      margin: 40px 0;
+    }
+    .it-block {
+      flex: 1;
+      text-align: center;
+      padding: 16px 8px;
+      border-radius: 6px;
+    }
+    .it-block.spring {
+      background: rgba(37,99,235,0.15);
+      border: 1px solid rgba(37,99,235,0.3);
+    }
+    .it-block.gap {
+      flex: 1.5;
+      background: rgba(56,189,248,0.04);
+      border: 1px dashed rgba(56,189,248,0.2);
+      font-family: var(--font-mono);
+      font-size: 0.6rem;
+      letter-spacing: 2px;
+      color: var(--gris-azul);
+    }
+    .it-block.autumn {
+      background: rgba(249,115,22,0.1);
+      border: 1px solid rgba(249,115,22,0.3);
+    }
+    .it-arrow {
+      font-size: 1.4rem;
+      color: var(--gris-azul);
+      padding: 0 8px;
+    }
+    .it-label {
+      font-family: var(--font-mono);
+      font-size: 0.6rem;
+      letter-spacing: 3px;
+      margin-bottom: 6px;
+    }
+    .it-value {
+      font-family: var(--font-sub);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--blanco);
+    }
+
+    /* ============================================================ PROPHETIC MAP SECTION */
+    #mapa-profetico {
+      background: var(--azul-noche);
+      padding: 100px 24px;
+    }
+    .map-table-wrap {
+      overflow-x: auto;
+      margin-top: 48px;
+      border-radius: 8px;
+      border: 1px solid rgba(56,189,248,0.15);
+    }
+    table.map-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+    }
+    table.map-table th {
+      background: rgba(26,58,122,0.5);
+      color: var(--celeste);
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      padding: 14px 18px;
+      text-align: left;
+      border-bottom: 1px solid rgba(56,189,248,0.2);
+    }
+    table.map-table td {
+      padding: 14px 18px;
+      border-bottom: 1px solid rgba(56,189,248,0.07);
+      vertical-align: top;
+      color: var(--blanco-suave);
+    }
+    table.map-table tr:last-child td { border-bottom: none; }
+    table.map-table tr:hover td { background: rgba(56,189,248,0.04); }
+    .cumplido {
+      display: inline-block;
+      background: rgba(34,197,94,0.15);
+      color: #86efac;
+      border: 1px solid rgba(34,197,94,0.25);
+      font-family: var(--font-mono);
+      font-size: 0.58rem;
+      letter-spacing: 2px;
+      padding: 3px 9px;
+      border-radius: 3px;
+    }
+    .pendiente {
+      display: inline-block;
+      background: rgba(249,115,22,0.12);
+      color: var(--naranja-oro);
+      border: 1px solid rgba(249,115,22,0.25);
+      font-family: var(--font-mono);
+      font-size: 0.58rem;
+      letter-spacing: 2px;
+      padding: 3px 9px;
+      border-radius: 3px;
+    }
+
+    /* ============================================================ CONCLUSION */
+    #conclusion {
+      background: linear-gradient(180deg, var(--azul-profundo) 0%, var(--azul-noche) 100%);
+    }
+    .conclusion-pull {
+      font-family: var(--font-title);
+      font-size: clamp(1.4rem, 3.5vw, 2.2rem);
+      font-weight: 700;
+      color: var(--celeste);
+      line-height: 1.3;
+      text-align: center;
+      max-width: 780px;
+      margin: 0 auto 48px;
+    }
+    .conclusion-pull span { color: var(--naranja); }
+    .maranatha {
+      text-align: center;
+      margin-top: 56px;
+    }
+    .maranatha-text {
+      font-family: var(--font-title);
+      font-size: clamp(2rem, 6vw, 4rem);
+      color: transparent;
+      background: linear-gradient(135deg, var(--celeste), var(--naranja));
+      -webkit-background-clip: text;
+      background-clip: text;
+      letter-spacing: 8px;
+    }
+    .maranatha-sub {
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      letter-spacing: 5px;
+      color: var(--gris-azul);
+      margin-top: 8px;
+    }
+
+    /* ============================================================ FOOTER */
+    footer {
+      background: var(--negro);
+      border-top: 1px solid rgba(56,189,248,0.12);
+      padding: 56px 24px 32px;
+      text-align: center;
+    }
+    .footer-logo {
+      font-family: var(--font-title);
+      font-size: 2rem;
+      color: var(--azul-real);
+      letter-spacing: 4px;
+      margin-bottom: 8px;
+    }
+    .footer-name {
+      font-family: var(--font-sub);
+      font-size: 0.8rem;
+      letter-spacing: 6px;
+      color: var(--celeste);
+      margin-bottom: 24px;
+    }
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+    .footer-links a {
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      letter-spacing: 2px;
+      color: var(--gris-azul);
+      text-decoration: none;
+      transition: var(--transicion);
+    }
+    .footer-links a:hover { color: var(--celeste); }
+    .footer-copy {
+      font-family: var(--font-mono);
+      font-size: 0.58rem;
+      letter-spacing: 2px;
+      color: rgba(140,160,200,0.3);
+      margin-top: 24px;
+    }
+
+    /* ============================================================ REVEAL ANIMATION */
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+    .reveal-delay-4 { transition-delay: 0.4s; }
+
+    /* ============================================================ KEYFRAMES */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes scrollPulse {
+      0%, 100% { opacity: 0.4; transform: scaleY(1); }
+      50%       { opacity: 1;   transform: scaleY(1.2); }
+    }
+    @keyframes glow {
+      0%, 100% { text-shadow: 0 0 20px rgba(56,189,248,0.3); }
+      50%       { text-shadow: 0 0 40px rgba(56,189,248,0.6); }
+    }
+
+    /* ============================================================ RESPONSIVE */
+    @media (max-width: 900px) {
+      .intro-grid { grid-template-columns: 1fr; }
+      .feast-columns { grid-template-columns: 1fr; }
+      .timeline { flex-wrap: wrap; justify-content: center; }
+      .timeline::before { display: none; }
+      .interval-timeline { flex-direction: column; gap: 8px; }
+      .it-arrow { transform: rotate(90deg); }
+      nav { padding: 0 16px; }
+      .nav-links { display: none; }
+      .feast-header-band { padding: 24px; gap: 16px; }
+    }
+    @media (max-width: 600px) {
+      section { padding: 64px 16px; }
+      .interval-box { padding: 24px; }
+      .feast-grid { grid-template-columns: 1fr; }
+      .intro-stat-grid { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===================================================== NAV -->
+<nav>
+  <a href="#hero" class="nav-logo">LEV<span>·</span>23</a>
+  <ul class="nav-links">
+    <li><a href="#intro">Introducción</a></li>
+    <li><a href="#fiestas">Las 7 Fiestas</a></li>
+    <li><a href="#fiesta-sabado">Sábado</a></li>
+    <li><a href="#fiesta-pascua">Pascua</a></li>
+    <li><a href="#fiesta-primicias">Primicias</a></li>
+    <li><a href="#fiesta-pentecostes">Pentecostés</a></li>
+    <li><a href="#intervalo">Paréntesis</a></li>
+    <li><a href="#fiesta-trompetas">Trompetas</a></li>
+    <li><a href="#fiesta-expiacion">Expiación</a></li>
+    <li><a href="#fiesta-tabernaculos">Tabernáculos</a></li>
+    <li><a href="#mapa-profetico">Mapa Profético</a></li>
+    <li><a href="#conclusion">Conclusión</a></li>
+  </ul>
+</nav>
+
+<!-- ===================================================== HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <!-- Menorah decorativa SVG -->
+  <svg class="hero-menorah" viewBox="0 0 300 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect x="140" y="20" width="20" height="200" rx="4" fill="white"/>
+    <rect x="100" y="60" width="100" height="16" rx="4" fill="white"/>
+    <rect x="60" y="80" width="180" height="16" rx="4" fill="white"/>
+    <rect x="60" y="64" width="16" height="80" rx="4" fill="white"/>
+    <rect x="100" y="44" width="16" height="80" rx="4" fill="white"/>
+    <rect x="184" y="44" width="16" height="80" rx="4" fill="white"/>
+    <rect x="224" y="64" width="16" height="80" rx="4" fill="white"/>
+    <ellipse cx="68" cy="28" rx="6" ry="10" fill="white"/>
+    <ellipse cx="108" cy="10" rx="6" ry="10" fill="white"/>
+    <ellipse cx="148" cy="0" rx="6" ry="10" fill="white"/>
+    <ellipse cx="192" cy="10" rx="6" ry="10" fill="white"/>
+    <ellipse cx="232" cy="28" rx="6" ry="10" fill="white"/>
+    <rect x="120" y="220" width="60" height="16" rx="4" fill="white"/>
+    <rect x="100" y="236" width="100" height="20" rx="4" fill="white"/>
+  </svg>
+  <div class="hero-content">
+    <p class="hero-eyebrow">▸ ESTUDIO BÍBLICO DISPENSACIONALISTA ◂</p>
+    <h1 class="hero-title"><span class="accent">Las Fiestas</span><br/>de Jehová</h1>
+    <div class="hero-num">23</div>
+    <p class="hero-subtitle">Levítico 23 · Un Calendario Sagrado, Profético y Eterno</p>
+    <div class="verse-block" onclick="abrirVersiculo('Levítico 23:2')" style="max-width:620px;margin:0 auto 12px;cursor:pointer;">
+      <div class="verse-ref">Levítico 23:2 · RVR1960</div>
+      <div class="verse-text">«Las fiestas solemnes de Jehová, las cuales proclamaréis como santas convocaciones, serán estas…»</div>
+      <div class="verse-click-hint">CLIC PARA LEER EN BIBLEGATEWAY ↗</div>
+    </div>
+    <p class="hero-verse-ref">Haz clic en cualquier versículo para leerlo en BibleGateway RVR1960</p>
+    <a href="#intro" class="hero-cta">Comenzar el Estudio ↓</a>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span>SCROLL</span>
+  </div>
+</section>
+
+<!-- ===================================================== CALENDAR STRIP -->
+<div class="calendar-strip">
+  <p class="strip-label">▸ ORDEN PROFÉTICO DE LAS SIETE FIESTAS ◂</p>
+  <div class="timeline container-wide">
+    <a href="#fiesta-sabado" class="tl-item primavera">
+      <div class="tl-dot"></div>
+      <div class="tl-num">✦</div>
+      <div class="tl-name">SÁBADO<br/><span class="tl-season">Shabbat</span></div>
+    </a>
+    <a href="#fiesta-pascua" class="tl-item primavera">
+      <div class="tl-dot"></div>
+      <div class="tl-num">I</div>
+      <div class="tl-name">PASCUA<br/><span class="tl-season">Pésaj · 14 Nisán</span></div>
+    </a>
+    <a href="#fiesta-panes" class="tl-item primavera">
+      <div class="tl-dot"></div>
+      <div class="tl-num">II</div>
+      <div class="tl-name">PANES SIN<br/>LEVADURA<br/><span class="tl-season">15-21 Nisán</span></div>
+    </a>
+    <a href="#fiesta-primicias" class="tl-item primavera">
+      <div class="tl-dot"></div>
+      <div class="tl-num">III</div>
+      <div class="tl-name">PRIMICIAS<br/><span class="tl-season">Bikkurim</span></div>
+    </a>
+    <a href="#fiesta-pentecostes" class="tl-item primavera">
+      <div class="tl-dot"></div>
+      <div class="tl-num">IV</div>
+      <div class="tl-name">PENTECOSTÉS<br/><span class="tl-season">Shavuot · +50 días</span></div>
+    </a>
+    <a href="#intervalo" class="tl-item intervalo">
+      <div class="tl-dot"></div>
+      <div class="tl-num">⋯</div>
+      <div class="tl-name">ERA DE LA<br/>IGLESIA</div>
+    </a>
+    <a href="#fiesta-trompetas" class="tl-item otono">
+      <div class="tl-dot"></div>
+      <div class="tl-num">V</div>
+      <div class="tl-name">TROMPETAS<br/><span class="tl-season">Rosh Hashaná · 1 Tishrí</span></div>
+    </a>
+    <a href="#fiesta-expiacion" class="tl-item otono">
+      <div class="tl-dot"></div>
+      <div class="tl-num">VI</div>
+      <div class="tl-name">EXPIACIÓN<br/><span class="tl-season">Yom Kipur · 10 Tishrí</span></div>
+    </a>
+    <a href="#fiesta-tabernaculos" class="tl-item otono">
+      <div class="tl-dot"></div>
+      <div class="tl-num">VII</div>
+      <div class="tl-name">TABERNÁCULOS<br/><span class="tl-season">Sukkot · 15-22 Tishrí</span></div>
+    </a>
+  </div>
+  <div class="strip-legend">
+    <div class="legend-item">
+      <div class="legend-dot" style="background:var(--azul-vivo)"></div>
+      <span style="color:var(--gris-azul)">PRIMAVERA — Ya cumplidas en la 1.ª Venida</span>
+    </div>
+    <div class="legend-item">
+      <div class="legend-dot" style="background:rgba(56,189,248,0.2)"></div>
+      <span style="color:var(--gris-azul)">Era de la Iglesia — Paréntesis Profético</span>
+    </div>
+    <div class="legend-item">
+      <div class="legend-dot" style="background:var(--naranja)"></div>
+      <span style="color:var(--gris-azul)">OTOÑO — Pendientes de cumplimiento</span>
+    </div>
+  </div>
+</div>
+
+<!-- ===================================================== INTRODUCCIÓN -->
+<section id="intro">
+  <div class="container">
+    <div class="section-eyebrow reveal">▸ INTRODUCCIÓN AL ESTUDIO</div>
+    <h2 class="section-title reveal">Un Calendario que<br/><span class="celeste">Dios mismo diseñó</span></h2>
+    <div class="section-divider reveal"></div>
+
+    <div class="intro-grid">
+      <div>
+        <p class="reveal">El capítulo 23 del libro de Levítico es uno de los textos más ricos y programáticamente densos de toda la Sagrada Escritura. En sus cuarenta y cuatro versículos, Dios organiza el calendario sagrado de Israel alrededor de siete fiestas principales, instituidas no como meros rituales culturales, sino como <span class="heb-term">מִקְרָא-קֹדֶשׁ (miqrá-qodesh)</span> — «convocaciones santas», encuentros divinamente orquestados entre el Creador y su pueblo.</p>
+
+        <p class="reveal">La palabra central de toda la sección es el término hebreo <span class="heb-term">מוֹעֵד (moed)</span>, que puede traducirse como «tiempo señalado», «cita fija» o «encuentro convenido». No estamos ante celebraciones populares de origen humano, sino ante <em>citas anuales que el mismo Dios ha inscrito en el tejido del tiempo</em>. El soberano Señor del universo agenda encuentros con su pueblo.</p>
+
+        <div class="verse-block reveal" onclick="abrirVersiculo('Colosenses 2:17')">
+          <div class="verse-ref">Colosenses 2:17 · RVR1960</div>
+          <div class="verse-text">«Todo lo cual es sombra de lo que ha de venir; pero el cuerpo es de Cristo.»</div>
+          <div class="verse-click-hint">CLIC PARA LEER EN BIBLEGATEWAY ↗</div>
+        </div>
+
+        <p class="reveal">El dispensacionalismo clásico —corriente hermenéutica enseñada en el <strong>Instituto Bíblico Palabra de Vida Argentina</strong> (PDVA) y en <strong>Harvest Bautista</strong>— encuentra en las siete fiestas un <em>calendario profético de extraordinaria precisión</em>. Dios ha incorporado en el ciclo litúrgico de Israel una hoja de ruta de los grandes eventos redentores: los ya cumplidos en la Primera Venida y los que aguardan en la Segunda.</p>
+
+        <div class="reveal">
+          <span class="key-term">מוֹעֲדִים · moedim</span>
+          <span class="key-term">Tiempos Señalados</span>
+          <span class="key-term">Ensayos Proféticos</span>
+          <span class="key-term">Dispensacionalismo Clásico</span>
+        </div>
+      </div>
+
+      <div>
+        <div class="intro-stat-grid reveal">
+          <div class="stat-card">
+            <div class="stat-num">7</div>
+            <div class="stat-label">Fiestas del Señor</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">44</div>
+            <div class="stat-label">Versículos del Cap. 23</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">4</div>
+            <div class="stat-label">Fiestas de Primavera<br/>(ya cumplidas)</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">3</div>
+            <div class="stat-label">Fiestas de Otoño<br/>(pendientes)</div>
+          </div>
+        </div>
+
+        <div class="verse-block reveal" onclick="abrirVersiculo('1 Corintios 10:11')" style="margin-top:24px;">
+          <div class="verse-ref">1 Corintios 10:11 · RVR1960</div>
+          <div class="verse-text">«Y estas cosas les acontecieron como ejemplo, y están escritas para amonestarnos a nosotros, a quienes han alcanzado los fines de los siglos.»</div>
+          <div class="verse-click-hint">CLIC PARA LEER EN BIBLEGATEWAY ↗</div>
+        </div>
+
+        <div class="verse-block reveal" onclick="abrirVersiculo('Levítico 23:2')">
+          <div class="verse-ref">Levítico 23:2 · RVR1960</div>
+          <div class="verse-text">«Habla a los hijos de Israel y diles: Las fiestas solemnes de Jehová, las cuales proclamaréis como santas convocaciones, serán estas…»</div>
+          <div class="verse-click-hint">CLIC PARA LEER EN BIBLEGATEWAY ↗</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================== PANORAMA GENERAL -->
+<section id="fiestas" style="background:linear-gradient(180deg,var(--azul-noche),var(--azul-profundo));padding-top:80px;padding-bottom:80px;">
+  <div class="container-wide">
+    <div class="section-eyebrow reveal" style="text-align:center;">▸ LAS SIETE FIESTAS ◂</div>
+    <h2 class="section-title reveal" style="text-align:center;">El Mapa Completo del<br/><span class="celeste">Plan Redentor de Dios</span></h2>
+    <div class="section-divider reveal" style="margin:0 auto 8px;"></div>
+
+    <div class="feast-grid reveal">
+      <!-- Sábado -->
+      <a href="#fiesta-sabado" class="feast-card">
+        <div class="feast-card-header">
+          <div class="feast-num-badge badge-primavera">✦</div>
+          <div class="feast-card-meta">
+            <div class="feast-card-season season-primavera">FUNDAMENTO SEMANAL</div>
+            <div class="feast-card-name">El Sábado</div>
+            <div class="feast-card-heb">Shabbat · שַׁבָּת</div>
+          </div>
+        </div>
+        <div class="feast-card-body">
+          <p class="feast-card-desc">El descanso sagrado semanal que enmarca todo el sistema festivo y prefigura el reposo eterno en Cristo y el milenio.</p>
+          <div class="feast-card-ref">Lev. 23:3 <span class="feast-card-arrow">→</span></div>
+        </div>
+      </a>
+      <!-- Pascua -->
+      <a href="#fiesta-pascua" class="feast-card">
+        <div class="feast-card-header">
+          <div class="feast-num-badge badge-primavera">I</div>
+          <div class="feast-card-meta">
+            <div class="feast-card-season season-primavera">14 NISÁN · PRIMAVERA</div>
+            <div class="feast-card-name">La Pascua</div>
+            <div class="feast-card-heb">Pésaj · פֶּסַח</div>
+          </div>
+        </div>
+        <div class="feast-card-body">
+          <p class="feast-card-desc">El cordero sin defecto sacrificado cuya sangre protege al primogénito del juicio. Cumplida en la crucifixión de Cristo.</p>
+          <div class="feast-card-ref">Lev. 23:4–5 · 1 Co. 5:7 <span class="feast-card-arrow">→</span></div>
+        </div>
+      </a>
+      <!-- Panes sin levadura -->
+      <a href="#fiesta-panes" class="feast-card">
+        <div class="feast-card-header">
+          <div class="feast-num-badge badge-primavera">II</div>
+          <div class="feast-card-meta">
+            <div class="feast-card-season season-primavera">15–21 NISÁN · PRIMAVERA</div>
+            <div class="feast-card-name">Panes sin Levadura</div>
+            <div class="feast-card-heb">Jag HaMatzot · מַצּוֹת</div>
+          </div>
+        </div>
+        <div class="feast-card-body">
+          <p class="feast-card-desc">Siete días sin fermento: el Señor en la tumba sin corrupción. La santidad del redimido frente al principio del pecado.</p>
+          <div class="feast-card-ref">Lev. 23:6–8 · Sal. 16:10 <span class="feast-card-arrow">→</span></div>
+        </div>
+      </a>
+      <!-- Primicias -->
+      <a href="#fiesta-primicias" class="feast-card">
+        <div class="feast-card-header">
+          <div class="feast-num-badge badge-primavera">III</div>
+          <div class="feast-card-meta">
+            <div class="feast-card-season season-primavera">PRIMER DÍA POST-SÁBADO · NISÁN</div>
+            <div class="feast-card-name">Las Primicias</div>
+            <div class="feast-card-heb">Bikkurim · בִּכּוּרִים</div>
+          </div>
+        </div>
+        <div class="feast-card-body">
+          <p class="feast-card-desc">La gavilla mecida ante Jehová: Cristo resucitó el primer día de la semana como primicia de la cosecha de los muertos.</p>
+          <div class="feast-card-ref">Lev. 23:9–14 · 1 Co. 15:20 <span class="feast-card-arrow">→</span></div>
+        </div>
+      </a>
+      <!-- Pentecostés -->
+      <a href="#fiesta-pentecostes" class="feast-card">
+        <div class="feast-card-header">
+          <div class="feast-num-badge badge-primavera">IV</div>
+          <div class="feast-card-meta">
+            <div class="feast-card-season season-primavera">50 DÍAS DESPUÉS · PRIMAVERA</div>
+            <div class="feast-card-name">Pentecostés</div>
+            <div class="feast-card-heb">Shavuot · שָׁבֻעוֹת</div>
+          </div>
+        </div>
+        <div class="feast-card-body">
+          <p class="feast-card-desc">Dos panes con levadura: la Iglesia de judíos y gentiles. Cumplida en el derramamiento del Espíritu Santo en Hechos 2.</p>
+          <div class="feast-card-ref">Lev. 23:15–22 · Hch. 2:1–4 <span class="feast-card-arrow">→</span></div>
+        </div>
+      </a>
+      <!-- Intervalo -->
+      <a href="#intervalo" class="feast-card" style="border-color:rgba(56,189,248,0.15);">
+        <div class="feast-card-header">
+          <div class="feast-num-badge badge-intervalo">⋯</div>
+          <div class="feast-card-meta">
+            <div class="feast-card-season season-intervalo">4 MESES SIN FESTIVIDADES</div>
+            <div class="feast-card-name">El Gran Paréntesis</div>
+            <div class="feast-card-heb">Era de la Iglesia</div>
+          </div>
+        </div>
+        <div class="feast-card-body">
+          <p class="feast-card-desc">El silencio festivo entre primavera y otoño prefigura la Era de la Iglesia: el misterio escondido por siglos (Ef. 3:6).</p>
+          <div class="feast-card-ref">Ef. 3:6 · Ro. 11:25 <span class="feast-card-arrow">→</span></div>
+        </div>
+      </a>
+      <!-- Trompetas -->
+      <a href="#fiesta-trompetas" class="feast-card">
+        <div class="feast-card-header">
+          <div class="feast-num-badge badge-otono">V</div>
+          <div class="feast-card-meta">
+            <div class="feast-card-season season-otono">1 TISHRÍ · OTOÑO</div>
+            <div class="feast-card-name">Las Trompetas</div>
+            <div class="feast-card-heb">Rosh Hashaná · תְּרוּעָה</div>
+          </div>
+        </div>
+        <div class="feast-card-body">
+          <p class="feast-card-desc">El shofar que convoca: prefigura el regreso de Cristo y el llamamiento escatológico de Israel. Aún sin cumplimiento.</p>
+          <div class="feast-card-ref">Lev. 23:23–25 · 1 Ts. 4:16 <span class="feast-card-arrow">→</span></div>
+        </div>
+      </a>
+      <!-- Expiación -->
+      <a href="#fiesta-expiacion" class="feast-card">
+        <div class="feast-card-header">
+          <div class="feast-num-badge badge-otono">VI</div>
+          <div class="feast-card-meta">
+            <div class="feast-card-season season-otono">10 TISHRÍ · OTOÑO</div>
+            <div class="feast-card-name">El Día de la Expiación</div>
+            <div class="feast-card-heb">Yom Kipur · כִּפּוּר</div>
+          </div>
+        </div>
+        <div class="feast-card-body">
+          <p class="feast-card-desc">El día más solemne: el sumo sacerdote entra al Lugar Santísimo. Cumplimiento parcial en la cruz; plenitud en Israel al fin.</p>
+          <div class="feast-card-ref">Lev. 23:26–32 · Heb. 9:11–12 <span class="feast-card-arrow">→</span></div>
+        </div>
+      </a>
+      <!-- Tabernáculos -->
+      <a href="#fiesta-tabernaculos" class="feast-card">
+        <div class="feast-card-header">
+          <div class="feast-num-badge badge-otono">VII</div>
+          <div class="feast-card-meta">
+            <div class="feast-card-season season-otono">15–22 TISHRÍ · OTOÑO</div>
+            <div class="feast-card-name">Los Tabernáculos</div>
+            <div class="feast-card-heb">Sukkot · סֻכּוֹת</div>
+          </div>
+        </div>
+        <div class="feast-card-body">
+          <p class="feast-card-desc">Siete días de regocijo en cabañas: la habitación de Dios con su pueblo. Prefigura el Reino Milenial de Cristo sobre la tierra.</p>
+          <div class="feast-card-ref">Lev. 23:33–44 · Zac. 14:16 <span class="feast-card-arrow">→</span></div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================== FIESTA: SÁBADO -->
+<section id="fiesta-sabado" class="feast-section">
+  <div class="container">
+    <div class="feast-header-band reveal">
+      <div class="feast-big-num primavera-color">✦</div>
+      <div class="feast-header-text">
+        <div class="feast-header-eyebrow">▸ EL FUNDAMENTO SEMANAL</div>
+        <div class="feast-header-title">El Sábado</div>
+        <div class="feast-header-sub">SHABBAT · שַׁבָּת · «CESAR, REPOSAR»</div>
+      </div>
+    </div>
+    <div class="verse-block reveal" onclick="abrirVersiculo('Levítico 23:3')">
+      <div class="verse-ref">Levítico 23:3 · RVR1960</div>
+      <div class="verse-text">«Seis días se trabajará, pero el séptimo día será de reposo completo, santa convocación; ningún trabajo haréis; es día de reposo de Jehová dondequiera que habitéis.»</div>
+      <div class="verse-click-hint">CLIC PARA LEER EN BIBLEGATEWAY ↗</div>
+    </div>
+    <div class="feast-columns">
+      <div class="feast-col reveal">
+        <div class="feast-col-title">EXPLICACIÓN PROFUNDA</div>
+        <p>El sábado encabeza el capítulo 23 como fundamento teológico de todo el sistema festivo. La palabra <span class="heb-term">שַׁבָּת (shabbat)</span> proviene de la raíz que significa «cesar, reposar». En el pensamiento bíblico, el reposo no es pasividad, sino consagración: apartar tiempo para que Dios sea el centro.</p>
+        <p>Fue instituido en la creación misma (<a class="vref" href="#" onclick="abrirVersiculo('Génesis 2:1-3');return false;">Gn. 2:1-3</a>) y codificado en el Decálogo (<a class="vref" href="#" onclick="abrirVersiculo('Éxodo 20:8-11');return false;">Éx. 20:8-11</a>). Su fundamento es doble: <em>cosmológico</em> —Dios mismo reposó el séptimo día— y <em>redentor</em> —Israel recordaba su liberación de Egipto.</p>
+        <p>«Dondequiera que habitéis» es una frase clave: el descanso sabático no estaba atado a Jerusalén ni al templo. Era la fiesta más accesible y portable de todas: una cita semanal con Dios sin requerir santuario ni sacerdote.</p>
+      </div>
+      <div class="feast-col reveal reveal-delay-1">
+        <div class="feast-col-title">MAPA PROFÉTICO</div>
+        <div class="prophecy-badge"><span class="icon">🔮</span> TIPOLOGÍA CUMPLIDA Y FUTURA</div>
+        <p>El escritor de Hebreos es explícito: el sábado apunta al reposo espiritual en Cristo.</p>
+        <div class="verse-block" onclick="abrirVersiculo('Hebreos 4:9-10')" style="margin:12px 0;">
+          <div class="verse-ref">Hebreos 4:9-10 · RVR1960</div>
+          <div class="verse-text">«Por tanto, queda un reposo para el pueblo de Dios. Porque el que ha entrado en su reposo, también ha reposado de sus obras, como Dios de las suyas.»</div>
+          <div class="verse-click-hint">CLIC PARA LEER ↗</div>
+        </div>
+        <p>En segundo lugar, el sábado prefigura el <strong>Reino Milenial</strong>: seis días de labor humana seguidos de un día de reposo bajo el gobierno directo de Dios — imagen de los seis mil años de historia humana culminando en el gran sábado de mil años (<a class="vref" href="#" onclick="abrirVersiculo('Apocalipsis 20:1-6');return false;">Ap. 20:1-6</a>).</p>
+      </div>
+      <div class="feast-col reveal reveal-delay-2">
+        <div class="feast-col-title naranja">LECCIONES PRÁCTICAS</div>
+        <ul class="lesson-list">
+          <li>El ser humano no fue diseñado para funcionar sin descanso. El ritmo trabajo-reposo es parte del orden creacional.</li>
+          <li>Quien puede detenerse un día de siete proclama con su vida que la provisión no depende únicamente de su propio esfuerzo: es un acto de fe.</li>
+          <li>«Santa convocación» implica comunidad, no aislamiento. El reposo bíblico es solidario: involucra al sirviente, al forastero, al animal (<a class="vref" href="#" onclick="abrirVersiculo('Éxodo 20:10');return false;">Éx. 20:10</a>).</li>
+          <li>Cada domingo de adoración es un eco del sábado: un recordatorio de que Cristo ya reposó de la obra de redención y nosotros descansamos en Él.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================== FIESTA: PASCUA Y PANES -->
+<section id="fiesta-pascua" class="feast-section" style="background:linear-gradient(180deg,var(--azul-profundo),var(--azul-noche));">
+  <div class="container">
+    <div class="feast-header-band reveal">
+      <div class="feast-big-num primavera-color">I</div>
+      <div class="feast-header-text">
+        <div class="feast-header-eyebrow">▸ 14 NISÁN — PRIMAVERA · PRIMERA VENIDA</div>
+        <div class="feast-header-title">La Pascua</div>
+        <div class="feast-header-sub">PÉSAJ · פֶּסַח · «PASAR POR ALTO»</div>
+      </div>
+    </div>
+    <div class="verse-block reveal" onclick="abrirVersiculo('Levítico 23:4-5')">
+      <div class="verse-ref">Levítico 23:4-5 · RVR1960</div>
+      <div class="verse-text">«Estas son las fiestas solemnes de Jehová, las convocaciones santas, a las cuales convocaréis en sus tiempos: En el mes primero, a los catorce del mes, entre las dos tardes, pascua es de Jehová.»</div>
+      <div class="verse-click-hint">CLIC PARA LEER EN BIBLEGATEWAY ↗</div>
+    </div>
+    <div class="feast-columns">
+      <div class="feast-col reveal">
+        <div class="feast-col-title">EXPLICACIÓN PROFUNDA</div>
+        <p>La Pascua es la primera y más fundamental de todas las fiestas. Celebrada el 14 de Nisán, conmemora la liberación de la esclavitud egipcia narrada en <a class="vref" href="#" onclick="abrirVersiculo('Éxodo 12');return false;">Éxodo 12</a>. El cordero debía ser sin defecto, macho, de un año (<a class="vref" href="#" onclick="abrirVersiculo('Éxodo 12:5');return false;">Éx. 12:5</a>). Su sangre en los postes era la señal salvadora.</p>
+        <p>La palabra <span class="heb-term">pésaj</span> significa «pasar por alto» — el ángel destructor pasó sobre las casas señaladas con sangre: «Cuando yo vea la sangre, pasaré de vosotros» (<a class="vref" href="#" onclick="abrirVersiculo('Éxodo 12:13');return false;">Éx. 12:13</a>). <em>Sin sangre, no había protección. Con sangre, no había muerte.</em> Esta ecuación define la economía de la gracia divina desde el AT hasta el NT.</p>
+      </div>
+      <div class="feast-col reveal reveal-delay-1">
+        <div class="feast-col-title">MAPA PROFÉTICO</div>
+        <div class="prophecy-badge"><span class="icon">✅</span> CUMPLIMIENTO: CRUCIFIXIÓN · 14 NISÁN</div>
+        <p>El cumplimiento es el más transparente de las siete fiestas. Juan el Bautista lo anuncia: «He aquí el Cordero de Dios» (<a class="vref" href="#" onclick="abrirVersiculo('Juan 1:29');return false;">Jn. 1:29</a>). Pablo lo confirma:</p>
+        <div class="verse-block" onclick="abrirVersiculo('1 Corintios 5:7')" style="margin:12px 0;">
+          <div class="verse-ref">1 Corintios 5:7 · RVR1960</div>
+          <div class="verse-text">«Porque nuestra pascua, que es Cristo, ya fue sacrificada por nosotros.»</div>
+          <div class="verse-click-hint">CLIC PARA LEER ↗</div>
+        </div>
+        <p>Jesús fue crucificado en la tarde del 14 de Nisán, <em>exactamente cuando los sacerdotes sacrificaban los corderos pascuales en el templo</em>. No fue coincidencia: fue el cumplimiento literal de la cita profética inscrita dieciséis siglos antes.</p>
+      </div>
+      <div class="feast-col reveal reveal-delay-2">
+        <div class="feast-col-title naranja">LECCIONES PRÁCTICAS</div>
+        <ul class="lesson-list">
+          <li>La Pascua proclama que no hay redención sin sacrificio; no hay acceso a Dios sin mediación. La cruz no es una opción entre muchas: es el único fundamento de toda esperanza.</li>
+          <li>La sangre aplicada por fe en los postes de la puerta nos recuerda que la salvación es personal y deliberada: debe ser <em>apropiada</em> individualmente.</li>
+          <li>El cordero sin defecto señala la impecabilidad de Cristo (<a class="vref" href="#" onclick="abrirVersiculo('Hebreos 4:15');return false;">Heb. 4:15</a>): solo el perfecto puede expiar al imperfecto.</li>
+          <li>La familia reunida en torno al cordero prefigura la comunión de la mesa del Señor (<a class="vref" href="#" onclick="abrirVersiculo('1 Corintios 11:26');return false;">1 Co. 11:26</a>).</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Panes sin levadura - subsección -->
+    <div id="fiesta-panes" style="margin-top:64px;">
+      <div class="feast-header-band reveal" style="border-left-color:var(--azul-vivo);">
+        <div class="feast-big-num primavera-color">II</div>
+        <div class="feast-header-text">
+          <div class="feast-header-eyebrow">▸ 15–21 NISÁN — PRIMAVERA · PRIMERA VENIDA</div>
+          <div class="feast-header-title">Los Panes sin Levadura</div>
+          <div class="feast-header-sub">JAG HAMATZOT · מַצּוֹת · «SIN FERMENTO»</div>
+        </div>
+      </div>
+      <div class="verse-block reveal" onclick="abrirVersiculo('Levítico 23:6-8')">
+        <div class="verse-ref">Levítico 23:6-8 · RVR1960</div>
+        <div class="verse-text">«Y a los quince días de este mes es la fiesta solemne de los panes sin levadura a Jehová; siete días comeréis panes sin levadura. El primer día tendréis santa convocación; ningún trabajo de siervos haréis.»</div>
+        <div class="verse-click-hint">CLIC PARA LEER EN BIBLEGATEWAY ↗</div>
+      </div>
+      <div class="feast-columns">
+        <div class="feast-col reveal">
+          <div class="feast-col-title">EXPLICACIÓN PROFUNDA</div>
+          <p>Siete días completos sin levadura en los hogares israelitas. La levadura —<span class="heb-term">chametz</span>— representa el principio de corrupción. El pan sin levadura (<span class="heb-term">matzá</span>) recordaba la salida precipitada de Egipto, pero teológicamente comunicaba una verdad permanente: <em>la vida del redimido debe caracterizarse por la expulsión del pecado</em>.</p>
+          <div class="verse-block" onclick="abrirVersiculo('1 Corintios 5:6-8')" style="margin-top:16px;">
+            <div class="verse-ref">1 Corintios 5:6-8 · RVR1960</div>
+            <div class="verse-text">«¿No sabéis que un poco de levadura leuda toda la masa? Limpiaos, pues, de la vieja levadura… Así que celebremos la fiesta, no con la vieja levadura… sino con panes sin levadura, de sinceridad y de verdad.»</div>
+            <div class="verse-click-hint">CLIC PARA LEER ↗</div>
+          </div>
+        </div>
+        <div class="feast-col reveal reveal-delay-1">
+          <div class="feast-col-title">MAPA PROFÉTICO</div>
+          <div class="prophecy-badge"><span class="icon">✅</span> CUMPLIMIENTO: SEPULTURA — 3 DÍAS</div>
+          <p>El Señor Jesús —el Pan sin levadura— estuvo en la tumba durante tres días sin corrupción. El Salmo lo había profetizado:</p>
+          <div class="verse-block" onclick="abrirVersiculo('Salmos 16:10')" style="margin:12px 0;">
+            <div class="verse-ref">Salmos 16:10 · RVR1960</div>
+            <div class="verse-text">«Porque no dejarás mi alma en el Seol, ni permitirás que tu Santo vea corrupción.»</div>
+            <div class="verse-click-hint">CLIC PARA LEER ↗</div>
+          </div>
+          <p>Pedro citó este salmo en Pentecostés para demostrar que Jesús es el cumplimiento (<a class="vref" href="#" onclick="abrirVersiculo('Hechos 2:27');return false;">Hch. 2:27</a>). El cuerpo sin pecado no pudo ser retenido por la muerte.</p>
+        </div>
+        <div class="feast-col reveal reveal-delay-2">
+          <div class="feast-col-title naranja">LECCIONES PRÁCTICAS</div>
+          <ul class="lesson-list">
+            <li>La expulsión de la levadura era un proceso que requería búsqueda minuciosa por cada rincón del hogar: la santificación implica cooperación activa con el Espíritu.</li>
+            <li>La libertad de Egipto no era un fin, sino el punto de partida de una vida consagrada. La salvación no es la meta: es el inicio del discipulado.</li>
+            <li>El principio del pecado se introduce silenciosamente y fermenta todo (<a class="vref" href="#" onclick="abrirVersiculo('Mateo 16:6');return false;">Mt. 16:6</a>): la santidad requiere vigilancia permanente.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================== FIESTA: PRIMICIAS -->
+<section id="fiesta-primicias" class="feast-section">
+  <div class="container">
+    <div class="feast-header-band reveal">
+      <div class="feast-big-num primavera-color">III</div>
+      <div class="feast-header-text">
+        <div class="feast-header-eyebrow">▸ PRIMER DÍA TRAS EL SÁBADO DE PASCUA · PRIMERA VENIDA</div>
+        <div class="feast-header-title">Las Primicias</div>
+        <div class="feast-header-sub">BIKKURIM · בִּכּוּרִים · «PRIMEROS FRUTOS»</div>
+      </div>
+    </div>
+    <div class="verse-block reveal" onclick="abrirVersiculo('Levítico 23:10-11')">
+      <div class="verse-ref">Levítico 23:10-11 · RVR1960</div>
+      <div class="verse-text">«Cuando hayáis entrado en la tierra que yo os doy, y seguéis su mies, traeréis al sacerdote una gavilla por primicia de los primeros frutos de vuestra siega. Y él mecerá la gavilla delante de Jehová, para que seáis aceptos; el día siguiente del día de reposo la mecerá el sacerdote.»</div>
+      <div class="verse-click-hint">CLIC PARA LEER EN BIBLEGATEWAY ↗</div>
+    </div>
+    <div class="feast-columns">
+      <div class="feast-col reveal">
+        <div class="feast-col-title">EXPLICACIÓN PROFUNDA</div>
+        <p>Se celebraba el día siguiente al sábado durante la semana de Pascua —es decir, el <strong>primer día de la semana (domingo)</strong>. El sacerdote mecía ante Jehová una gavilla de los primeros frutos de la cebada, el primer grano en madurar.</p>
+        <p>El acto de «mecer» (<span class="heb-term">tenufá</span>) la gavilla era una presentación ante el Señor de todo el universo: agitación horizontal hacia los cuatro puntos cardinales y vertical hacia arriba y abajo. <em>Antes de cosechar, Israel daba lo primero a Dios</em>, confiando en que Él proveería el resto. Donde hay primicias, hay promesa de cosecha futura.</p>
+      </div>
+      <div class="feast-col reveal reveal-delay-1">
+        <div class="feast-col-title">MAPA PROFÉTICO</div>
+        <div class="prophecy-badge"><span class="icon">✅</span> CUMPLIMIENTO: RESURRECCIÓN · DOMINGO</div>
+        <p>Pablo lo explicita con claridad cristalina:</p>
+        <div class="verse-block" onclick="abrirVersiculo('1 Corintios 15:20-23')" style="margin:12px 0;">
+          <div class="verse-ref">1 Corintios 15:20-23 · RVR1960</div>
+          <div class="verse-text">«Mas ahora Cristo ha resucitado de los muertos; primicias de los que durmieron es hecho… Cada uno en su debido orden: Cristo, las primicias; luego los que son de Cristo, en su venida.»</div>
+          <div class="verse-click-hint">CLIC PARA LEER ↗</div>
+        </div>
+        <p>El Señor Jesús resucitó el <strong>primer día de la semana</strong> —el día exacto en que la gavilla de primicias era mecida ante Jehová. Su resurrección es la primicia: garantía de que habrá cosecha, que los muertos en Cristo resucitarán (<a class="vref" href="#" onclick="abrirVersiculo('1 Tesalonicenses 4:16');return false;">1 Ts. 4:16</a>).</p>
+      </div>
+      <div class="feast-col reveal reveal-delay-2">
+        <div class="feast-col-title naranja">LECCIONES PRÁCTICAS</div>
+        <ul class="lesson-list">
+          <li>Las primicias nos invitan a una <strong>generosidad radical basada en la confianza</strong>: Israel daba lo primero, no lo que sobraba. Esto es el fundamento bíblico del diezmo.</li>
+          <li>Ante la muerte, la Iglesia no llora «como los que no tienen esperanza» (<a class="vref" href="#" onclick="abrirVersiculo('1 Tesalonicenses 4:13');return false;">1 Ts. 4:13</a>), porque tiene la resurrección de Cristo como garantía objetiva.</li>
+          <li>Cada domingo es, en cierto sentido, una celebración de Primicias: el Señor está vivo, y su vida es la promesa de la nuestra.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================== FIESTA: PENTECOSTÉS -->
+<section id="fiesta-pentecostes" class="feast-section" style="background:linear-gradient(180deg,var(--azul-profundo),var(--azul-noche));">
+  <div class="container">
+    <div class="feast-header-band reveal">
+      <div class="feast-big-num primavera-color">IV</div>
+      <div class="feast-header-text">
+        <div class="feast-header-eyebrow">▸ 50 DÍAS DESPUÉS DE PRIMICIAS · PRIMERA VENIDA</div>
+        <div class="feast-header-title">Pentecostés</div>
+        <div class="feast-header-sub">SHAVUOT · שָׁבֻעוֹת · «SEMANAS»</div>
+      </div>
+    </div>
+    <div class="verse-block reveal" onclick="abrirVersiculo('Levítico 23:15-17')">
+      <div class="verse-ref">Levítico 23:15-17 · RVR1960</div>
+      <div class="verse-text">«Y contaréis desde el día que sigue al día de reposo, desde el día en que ofrecisteis la gavilla de la ofrenda mecida; siete semanas cumplidas serán. Hasta el día siguiente del séptimo día de reposo contaréis cincuenta días… Traed de vuestras habitaciones dos panes para ofrenda mecida, de dos décimas de efa de flor de harina, cocidos con levadura, como primicias para Jehová.»</div>
+      <div class="verse-click-hint">CLIC PARA LEER EN BIBLEGATEWAY ↗</div>
+    </div>
+    <div class="feast-columns">
+      <div class="feast-col reveal">
+        <div class="feast-col-title">EXPLICACIÓN PROFUNDA</div>
+        <p>Exactamente cincuenta días después de las Primicias —<span class="heb-term">pentekostē</span> en griego significa «quincuagésimo». La fiesta celebraba el cierre de la cosecha del trigo. Su detalle más singular: los dos panes con levadura, <em>la única ofrenda en todo el sistema levítico que lleva levadura y es aun así aceptada</em>. Este detalle requiere interpretación tipológica cuidadosa.</p>
+        <p>La fiesta también incluía el mandato de dejar los bordes del campo sin segar para el pobre y el forastero (<a class="vref" href="#" onclick="abrirVersiculo('Levítico 23:22');return false;">Lv. 23:22</a>). La generosidad hacia los marginados era inseparable de la celebración.</p>
+      </div>
+      <div class="feast-col reveal reveal-delay-1">
+        <div class="feast-col-title">MAPA PROFÉTICO</div>
+        <div class="prophecy-badge"><span class="icon">✅</span> CUMPLIMIENTO: HECHOS 2 — ESPÍRITU SANTO</div>
+        <div class="verse-block" onclick="abrirVersiculo('Hechos 2:1-4')" style="margin-bottom:12px;">
+          <div class="verse-ref">Hechos 2:1-4 · RVR1960</div>
+          <div class="verse-text">«Cuando llegó el día de Pentecostés, estaban todos unánimes juntos. Y de repente vino del cielo un estruendo… y fueron todos llenos del Espíritu Santo.»</div>
+          <div class="verse-click-hint">CLIC PARA LEER ↗</div>
+        </div>
+        <p>Los dos panes con levadura señalan a la Iglesia compuesta de <strong>judíos y gentiles</strong> —dos grupos distintos, ambos portadores del pecado, pero igualmente aceptados en Cristo como una nueva ofrenda (<a class="vref" href="#" onclick="abrirVersiculo('Efesios 2:14-16');return false;">Ef. 2:14-16</a>). El Espíritu es también las «primicias» de la herencia celestial (<a class="vref" href="#" onclick="abrirVersiculo('Romanos 8:23');return false;">Ro. 8:23</a>).</p>
+      </div>
+      <div class="feast-col reveal reveal-delay-2">
+        <div class="feast-col-title naranja">LECCIONES PRÁCTICAS</div>
+        <ul class="lesson-list">
+          <li>La vida cristiana no puede vivirse con solas fuerzas humanas. La Gran Comisión fue dada con la promesa del Espíritu como poder habilitador (<a class="vref" href="#" onclick="abrirVersiculo('Hechos 1:8');return false;">Hch. 1:8</a>).</li>
+          <li>Los dos panes con levadura nos recuerdan que Dios acepta a los imperfectos. La gracia es lo suficientemente grande para transformar a hombres y mujeres con luchas y presentarlos juntos como ofrenda nueva.</li>
+          <li>El mandato de dejar los bordes para el pobre: ninguna celebración espiritual es genuina si olvida a los vulnerables.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================== INTERVALO -->
+<section id="intervalo">
+  <div class="container">
+    <div class="section-eyebrow reveal" style="text-align:center;">▸ EL GRAN PARÉNTESIS PROFÉTICO</div>
+    <h2 class="section-title reveal" style="text-align:center;">El Silencio que<br/><span class="celeste">Habla más Fuerte</span></h2>
+    <div class="section-divider reveal" style="margin:0 auto 48px;"></div>
+
+    <div class="interval-box reveal">
+      <p>Entre Pentecostés y la fiesta de las Trompetas hay un intervalo de aproximadamente <strong>cuatro meses sin ninguna festividad mayor</strong> en el calendario levítico. Este silencio festivo no es un accidente: es uno de los datos proféticos más elocuentes del capítulo.</p>
+
+      <div class="interval-timeline">
+        <div class="it-block spring">
+          <div class="it-label" style="color:var(--celeste);">FIESTAS DE PRIMAVERA</div>
+          <div class="it-value">Pascua → Pentecostés</div>
+        </div>
+        <div class="it-arrow">→</div>
+        <div class="it-block gap">
+          <div class="it-label">ERA DE LA IGLESIA</div>
+          <div style="font-size:1.8rem;opacity:0.3;margin:8px 0;">⋯</div>
+          <div class="it-label">PARÉNTESIS PROFÉTICO</div>
+        </div>
+        <div class="it-arrow">→</div>
+        <div class="it-block autumn">
+          <div class="it-label" style="color:var(--naranja);">FIESTAS DE OTOÑO</div>
+          <div class="it-value">Trompetas → Tabernáculos</div>
+        </div>
+      </div>
+
+      <div class="verse-block" onclick="abrirVersiculo('Efesios 3:6')" style="margin:24px 0;">
+        <div class="verse-ref">Efesios 3:6 · RVR1960</div>
+        <div class="verse-text">«Que los gentiles son coherederos y miembros del mismo cuerpo, y copartícipes de la promesa en Cristo Jesús por medio del evangelio.»</div>
+        <div class="verse-click-hint">CLIC PARA LEER EN BIBLEGATEWAY ↗</div>
+      </div>
+
+      <p>El dispensacionalismo clásico interpreta este intervalo como la prefiguración de la <strong>Era de la Iglesia</strong> — el tiempo que transcurre entre el nacimiento de la Iglesia en Pentecostés y el regreso de Cristo anunciado por las fiestas de otoño. Durante este período, Dios forma una nueva comunidad de judíos y gentiles.</p>
+
+      <div class="verse-block" onclick="abrirVersiculo('Romanos 11:25')">
+        <div class="verse-ref">Romanos 11:25 · RVR1960</div>
+        <div class="verse-text">«Porque no quiero, hermanos, que ignoréis este misterio, para que no seáis arrogantes en cuanto a vosotros mismos: que ha acontecido a Israel endurecimiento en parte, hasta que haya entrado la plenitud de los gentiles.»</div>
+        <div class="verse-click-hint">CLIC PARA LEER EN BIBLEGATEWAY ↗</div>
+      </div>
+
+      <p style="margin-top:24px;">Cuando la plenitud de los gentiles entre —cuando el intervalo concluya— las fiestas de otoño comenzarán a cumplirse. El calendario de Levítico 23 no solo describe lo ya cumplido, sino que demarca con precisión profética lo que aún aguarda realización.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================== FIESTA: TROMPETAS -->
+<section id="fiesta-trompetas" class="feast-section" style="background:linear-gradient(180deg,var(--azul-noche),var(--azul-profundo));">
+  <div class="container">
+    <div class="feast-header-band otono reveal">
+      <div class="feast-big-num otono-color">V</div>
+      <div class="feast-header-text">
+        <div class="feast-header-eyebrow" style="color:var(--naranja-oro);">▸ 1 TISHRÍ · OTOÑO — AÚN SIN CUMPLIMIENTO</div>
+        <div class="feast-header-title">Las Trompetas</div>
+        <div class="feast-header-sub">ROSH HASHANÁ · יוֹם תְּרוּעָה · «DÍA DE ACLAMACIÓN»</div>
+      </div>
+    </div>
+    <div class="verse-block reveal" onclick="abrirVersiculo('Levítico 23:23-25')">
+      <div class="verse-ref">Levítico 23:23-25 · RVR1960</div>
+      <div class="verse-text">«En el séptimo mes, al primero del mes tendréis día de reposo, una conmemoración al son de trompetas, y una santa convocación. Ningún trabajo de siervos haréis; y ofreceréis ofrenda encendida a Jehová.»</div>
+      <div class="verse-click-hint">CLIC PARA LEER EN BIBLEGATEWAY ↗</div>
+    </div>
+    <div class="feast-columns">
+      <div class="feast-col reveal">
+        <div class="feast-col-title">EXPLICACIÓN PROFUNDA</div>
+        <p>La fiesta de las Trompetas (<span class="heb-term">Yom Teruá</span>) se celebraba el primer día del séptimo mes, Tishrí. El texto de Levítico 23 es notablemente escueto —apenas tres versículos— lo cual es en sí mismo un dato profético: su pleno significado no fue revelado en el AT, sino que permanece velado hasta su cumplimiento escatológico.</p>
+        <p>El <span class="heb-term">שׁוֹפָר (shofar)</span> era cuerno de carnero usado para convocar asambleas, anunciar guerras, proclamar el Año Jubilar y anunciar la presencia de Dios (<a class="vref" href="#" onclick="abrirVersiculo('Números 10:1-10');return false;">Núm. 10:1-10</a>). La fiesta introducía diez días de reflexión y arrepentimiento que culminaban en el Yom Kipur.</p>
+      </div>
+      <div class="feast-col reveal reveal-delay-1">
+        <div class="feast-col-title">MAPA PROFÉTICO</div>
+        <div class="prophecy-badge"><span class="icon">⏳</span> PENDIENTE — SEGUNDA VENIDA DE CRISTO</div>
+        <div class="verse-block" onclick="abrirVersiculo('1 Tesalonicenses 4:16-17')" style="margin:12px 0;">
+          <div class="verse-ref">1 Tesalonicenses 4:16-17 · RVR1960</div>
+          <div class="verse-text">«El Señor mismo descenderá del cielo con voz de mando, con voz de arcángel, y con trompeta de Dios, y los muertos en Cristo resucitarán primero.»</div>
+          <div class="verse-click-hint">CLIC PARA LEER ↗</div>
+        </div>
+        <div class="verse-block" onclick="abrirVersiculo('Mateo 24:31')">
+          <div class="verse-ref">Mateo 24:31 · RVR1960</div>
+          <div class="verse-text">«Y enviará sus ángeles con gran voz de trompeta, y juntarán a sus escogidos de los cuatro vientos, desde un extremo del cielo hasta el otro.»</div>
+          <div class="verse-click-hint">CLIC PARA LEER ↗</div>
+        </div>
+      </div>
+      <div class="feast-col reveal reveal-delay-2">
+        <div class="feast-col-title naranja">LECCIONES PRÁCTICAS</div>
+        <ul class="lesson-list">
+          <li>Las Trompetas nos llaman a vivir con <strong>urgencia escatológica</strong>. El creyente que comprende que la historia se mueve hacia una consumación no puede vivir como si el presente fuera eterno.</li>
+          <li>El shofar es una sacudida al alma adormecida: el Rey viene. Esta conciencia transforma prioridades, da sentido al sufrimiento y sostiene la esperanza en la tribulación.</li>
+          <li>Los diez días entre Trompetas y Expiación invitaban al examen de conciencia. Para el creyente, el anuncio de la venida de Cristo no es terror, sino esperanza que activa la vigilancia (<a class="vref" href="#" onclick="abrirVersiculo('Mateo 25:13');return false;">Mt. 25:13</a>).</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================== FIESTA: EXPIACIÓN -->
+<section id="fiesta-expiacion" class="feast-section">
+  <div class="container">
+    <div class="feast-header-band otono reveal">
+      <div class="feast-big-num otono-color">VI</div>
+      <div class="feast-header-text">
+        <div class="feast-header-eyebrow" style="color:var(--naranja-oro);">▸ 10 TISHRÍ · OTOÑO — DOBLE CUMPLIMIENTO</div>
+        <div class="feast-header-title">El Día de la Expiación</div>
+        <div class="feast-header-sub">YOM KIPUR · יוֹם כִּפּוּר · «DÍA DEL PERDÓN»</div>
+      </div>
+    </div>
+    <div class="verse-block reveal" onclick="abrirVersiculo('Levítico 23:26-28')">
+      <div class="verse-ref">Levítico 23:26-28 · RVR1960</div>
+      <div class="verse-text">«A los diez días de este séptimo mes será el día de expiación; tendréis santa convocación, y afligiréis vuestras almas, y ofreceréis ofrenda encendida a Jehová. Ningún trabajo haréis en este mismo día; porque es día de expiación, para reconciliaros delante de Jehová vuestro Dios.»</div>
+      <div class="verse-click-hint">CLIC PARA LEER EN BIBLEGATEWAY ↗</div>
+    </div>
+    <div class="feast-columns">
+      <div class="feast-col reveal">
+        <div class="feast-col-title">EXPLICACIÓN PROFUNDA</div>
+        <p>El Yom Kipur era, sin discusión, el día más solemne del calendario hebreo. El único día del año en que el sumo sacerdote podía entrar al <strong>Lugar Santísimo</strong> para presentar sangre expiatoria ante la presencia de Dios.</p>
+        <p>El ritual (detallado en <a class="vref" href="#" onclick="abrirVersiculo('Levítico 16');return false;">Levítico 16</a>) incluía dos machos cabríos: uno sacrificado cuya sangre era asperjada en el propiciatorio, y el <em>chivo expiatorio</em> (<span class="heb-term">azazel</span>) sobre cuya cabeza se confesaban todos los pecados del pueblo antes de enviarlo al desierto. El pueblo debía «afligir su alma» —ayunar— todo el día.</p>
+      </div>
+      <div class="feast-col reveal reveal-delay-1">
+        <div class="feast-col-title">MAPA PROFÉTICO</div>
+        <div class="prophecy-badge"><span class="icon">✅⏳</span> CUMPLIMIENTO PARCIAL + FUTURO</div>
+        <div class="verse-block" onclick="abrirVersiculo('Hebreos 9:11-12')" style="margin:12px 0;">
+          <div class="verse-ref">Hebreos 9:11-12 · RVR1960</div>
+          <div class="verse-text">«Pero estando ya presente Cristo… entró una vez para siempre en el Lugar Santísimo, habiendo obtenido eterna redención.»</div>
+          <div class="verse-click-hint">CLIC PARA LEER ↗</div>
+        </div>
+        <p>El cumplimiento futuro específico para Israel: el profeta Zacarías describe el momento en que Israel mirará al que traspasaron y llorará (<a class="vref" href="#" onclick="abrirVersiculo('Zacarías 12:10');return false;">Zac. 12:10</a>). Pablo anticipa cuando «todo Israel será salvo» (<a class="vref" href="#" onclick="abrirVersiculo('Romanos 11:26');return false;">Ro. 11:26</a>): el arrepentimiento nacional de Israel es el cumplimiento escatológico pleno del Yom Kipur.</p>
+      </div>
+      <div class="feast-col reveal reveal-delay-2">
+        <div class="feast-col-title naranja">LECCIONES PRÁCTICAS</div>
+        <ul class="lesson-list">
+          <li>El pecado tiene consecuencias serias. El chivo expiatorio que cargaba los pecados al desierto nos dice que Dios quiere que los pecados sean <em>removidos</em>, no solo cubiertos temporalmente.</li>
+          <li>En Cristo esa remoción es definitiva: «Cuanto está lejos el oriente del occidente, hizo alejar de nosotros nuestras rebeliones» (<a class="vref" href="#" onclick="abrirVersiculo('Salmos 103:12');return false;">Sal. 103:12</a>).</li>
+          <li>La magnificencia de la gracia presupone exactamente la gravedad del pecado: quien comprende el alto costo de la expiación no trivializará sus transgresiones.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================== FIESTA: TABERNÁCULOS -->
+<section id="fiesta-tabernaculos" class="feast-section" style="background:linear-gradient(180deg,var(--azul-profundo),var(--azul-noche));">
+  <div class="container">
+    <div class="feast-header-band otono reveal">
+      <div class="feast-big-num otono-color">VII</div>
+      <div class="feast-header-text">
+        <div class="feast-header-eyebrow" style="color:var(--naranja-oro);">▸ 15–22 TISHRÍ · OTOÑO — EL REINO MILENIAL</div>
+        <div class="feast-header-title">Los Tabernáculos</div>
+        <div class="feast-header-sub">SUKKOT · סֻכּוֹת · «CABAÑAS, ENRAMADAS»</div>
+      </div>
+    </div>
+    <div class="verse-block reveal" onclick="abrirVersiculo('Levítico 23:39-40')">
+      <div class="verse-ref">Levítico 23:39-40 · RVR1960</div>
+      <div class="verse-text">«A los quince días del mes séptimo, cuando hayáis recogido el fruto de la tierra, haréis fiesta a Jehová por siete días… Y tomaréis el primer día ramas con fruto de árbol hermoso, ramas de palmeras, ramas de árboles frondosos, y sauces de los arroyos, y os regocijaréis delante de Jehová vuestro Dios por siete días.»</div>
+      <div class="verse-click-hint">CLIC PARA LEER EN BIBLEGATEWAY ↗</div>
+    </div>
+    <div class="feast-columns">
+      <div class="feast-col reveal">
+        <div class="feast-col-title">EXPLICACIÓN PROFUNDA</div>
+        <p>La última y más festiva de todas las fiestas. Del 15 al 22 de Tishrí, los israelitas habitaban en <em>cabañas o enramadas</em> construidas de ramas, recordando los cuarenta años en el desierto bajo la protección de Jehová (<a class="vref" href="#" onclick="abrirVersiculo('Levítico 23:42-43');return false;">Lv. 23:42-43</a>).</p>
+        <p>Era también la fiesta de la cosecha final: graneros llenos, siega terminada. El texto la subraya con énfasis inusual: «<em>os regocijaréis delante de Jehová vuestro Dios por siete días</em>» (<a class="vref" href="#" onclick="abrirVersiculo('Deuteronomio 16:14-15');return false;">Dt. 16:14-15</a>). El Talmud la llamaría simplemente <strong>«la fiesta»</strong>, por antonomasia.</p>
+      </div>
+      <div class="feast-col reveal reveal-delay-1">
+        <div class="feast-col-title">MAPA PROFÉTICO</div>
+        <div class="prophecy-badge"><span class="icon">⏳</span> PENDIENTE — REINO MILENIAL</div>
+        <div class="verse-block" onclick="abrirVersiculo('Zacarías 14:16')" style="margin:12px 0;">
+          <div class="verse-ref">Zacarías 14:16 · RVR1960</div>
+          <div class="verse-text">«Y todos los que sobrevivieren de las naciones que vinieron contra Jerusalén, subirán de año en año para adorar al Rey, a Jehová de los ejércitos, y a celebrar la fiesta de los tabernáculos.»</div>
+          <div class="verse-click-hint">CLIC PARA LEER ↗</div>
+        </div>
+        <p>Esta es la única fiesta que el texto profético identifica explícitamente como la que se celebrará en el milenio. Cristo es también el verdadero Tabernáculo: el Verbo que «habitó» (<span class="heb-term">eskēnōsen</span> — «puso su tabernáculo») entre nosotros (<a class="vref" href="#" onclick="abrirVersiculo('Juan 1:14');return false;">Jn. 1:14</a>).</p>
+      </div>
+      <div class="feast-col reveal reveal-delay-2">
+        <div class="feast-col-title naranja">LECCIONES PRÁCTICAS</div>
+        <ul class="lesson-list">
+          <li>Los Tabernáculos nos enseñan a celebrar con <strong>gratitud radical</strong>: «Hubo un tiempo en que no teníamos nada, y Dios fue suficiente». Esa memoria es el fundamento del gozo genuino.</li>
+          <li>Las tiendas efímeras recuerdan el carácter provisional de todo lo terreno. La vida presente es una «enramada» hacia la ciudad permanente «cuyo arquitecto y constructor es Dios» (<a class="vref" href="#" onclick="abrirVersiculo('Hebreos 11:10');return false;">Heb. 11:10</a>).</li>
+          <li>La última fiesta del año es una fiesta de <strong>alegría</strong>: el calendario profético de Dios termina no en juicio, sino en celebración. «Toda lágrima será enjugada» (<a class="vref" href="#" onclick="abrirVersiculo('Apocalipsis 21:4');return false;">Ap. 21:4</a>).</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================== MAPA PROFÉTICO RESUMEN -->
+<section id="mapa-profetico">
+  <div class="container-wide">
+    <div class="section-eyebrow reveal" style="text-align:center;">▸ SÍNTESIS PROFÉTICA</div>
+    <h2 class="section-title reveal" style="text-align:center;">El Mapa Profético<br/><span class="celeste">de las Siete Fiestas</span></h2>
+    <div class="section-divider reveal" style="margin:0 auto 48px;"></div>
+    <div class="map-table-wrap reveal">
+      <table class="map-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Fiesta</th>
+            <th>Fecha</th>
+            <th>Cumplimiento en Cristo</th>
+            <th>Estado</th>
+            <th>Referencia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>✦</td>
+            <td><strong>El Sábado</strong></td>
+            <td>Semanal</td>
+            <td>Reposo espiritual en Cristo / Reino Milenial</td>
+            <td><span class="cumplido">PARCIAL</span></td>
+            <td><a class="vref" href="#" onclick="abrirVersiculo('Hebreos 4:9-10');return false;">Heb. 4:9-10</a></td>
+          </tr>
+          <tr>
+            <td>I</td>
+            <td><strong>La Pascua</strong></td>
+            <td>14 Nisán</td>
+            <td>Crucifixión de Cristo — el Cordero de Dios</td>
+            <td><span class="cumplido">CUMPLIDA ✓</span></td>
+            <td><a class="vref" href="#" onclick="abrirVersiculo('1 Corintios 5:7');return false;">1 Co. 5:7</a></td>
+          </tr>
+          <tr>
+            <td>II</td>
+            <td><strong>Panes sin Levadura</strong></td>
+            <td>15-21 Nisán</td>
+            <td>Sepultura: Cristo en la tumba sin corrupción</td>
+            <td><span class="cumplido">CUMPLIDA ✓</span></td>
+            <td><a class="vref" href="#" onclick="abrirVersiculo('Salmos 16:10');return false;">Sal. 16:10</a></td>
+          </tr>
+          <tr>
+            <td>III</td>
+            <td><strong>Las Primicias</strong></td>
+            <td>1.er día post-sábado</td>
+            <td>Resurrección de Cristo — el domingo</td>
+            <td><span class="cumplido">CUMPLIDA ✓</span></td>
+            <td><a class="vref" href="#" onclick="abrirVersiculo('1 Corintios 15:20');return false;">1 Co. 15:20</a></td>
+          </tr>
+          <tr>
+            <td>IV</td>
+            <td><strong>Pentecostés</strong></td>
+            <td>+50 días</td>
+            <td>Derramamiento del Espíritu Santo — Hechos 2</td>
+            <td><span class="cumplido">CUMPLIDA ✓</span></td>
+            <td><a class="vref" href="#" onclick="abrirVersiculo('Hechos 2:1-4');return false;">Hch. 2:1-4</a></td>
+          </tr>
+          <tr style="background:rgba(56,189,248,0.03);">
+            <td>⋯</td>
+            <td><em style="color:var(--gris-azul);">Era de la Iglesia</em></td>
+            <td><em style="color:var(--gris-azul);">Intervalo</em></td>
+            <td><em style="color:var(--gris-azul);">Paréntesis profético — el «misterio» (Ef. 3:6)</em></td>
+            <td><span class="pendiente">EN CURSO</span></td>
+            <td><a class="vref" href="#" onclick="abrirVersiculo('Romanos 11:25');return false;">Ro. 11:25</a></td>
+          </tr>
+          <tr>
+            <td>V</td>
+            <td><strong>Las Trompetas</strong></td>
+            <td>1 Tishrí</td>
+            <td>Regreso de Cristo / Arrebatamiento / Llamado a Israel</td>
+            <td><span class="pendiente">PENDIENTE ⏳</span></td>
+            <td><a class="vref" href="#" onclick="abrirVersiculo('1 Tesalonicenses 4:16');return false;">1 Ts. 4:16</a></td>
+          </tr>
+          <tr>
+            <td>VI</td>
+            <td><strong>El Día de la Expiación</strong></td>
+            <td>10 Tishrí</td>
+            <td>Cruz (parcial) + Conversión nacional de Israel (futura)</td>
+            <td><span class="pendiente">PARCIAL ⏳</span></td>
+            <td><a class="vref" href="#" onclick="abrirVersiculo('Zacarías 12:10');return false;">Zac. 12:10</a></td>
+          </tr>
+          <tr>
+            <td>VII</td>
+            <td><strong>Los Tabernáculos</strong></td>
+            <td>15-22 Tishrí</td>
+            <td>Reino Milenial de Cristo sobre la tierra restaurada</td>
+            <td><span class="pendiente">PENDIENTE ⏳</span></td>
+            <td><a class="vref" href="#" onclick="abrirVersiculo('Zacarías 14:16');return false;">Zac. 14:16</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================== CONCLUSIÓN -->
+<section id="conclusion">
+  <div class="container">
+    <div class="section-eyebrow reveal" style="text-align:center;">▸ CONCLUSIÓN</div>
+    <h2 class="section-title reveal" style="text-align:center;">Sombras que<br/><span class="celeste">Apuntan al Cuerpo</span></h2>
+    <div class="section-divider reveal" style="margin:0 auto 48px;"></div>
+
+    <p class="conclusion-pull reveal">Las siete fiestas de Levítico 23 son un <span>calendario diseñado por Dios</span> para revelar el plan redentor de la historia.</p>
+
+    <p class="reveal">Las siete fiestas de Levítico 23 no son reliquias de un pasado religioso superado. Son un documento profético de extraordinaria precisión, un calendario inscrito en el tiempo por el mismo Dios para revelar el plan redentor de la historia en forma de citas anuales, colores litúrgicos y ritmos agrícolas.</p>
+
+    <p class="reveal">Las cuatro fiestas de primavera —Pascua, Panes sin Levadura, Primicias y Pentecostés— encontraron su cumplimiento puntual en los eventos de la Primera Venida: la crucifixión, los días en la tumba, la resurrección y el derramamiento del Espíritu Santo, todos en las fechas exactas que las fiestas señalaban. El intervalo entre primavera y otoño describe el silencio del paréntesis eclesial —la Era de la Iglesia. Y las tres fiestas de otoño —Trompetas, Expiación y Tabernáculos— aguardan su cumplimiento en los eventos escatológicos de la Segunda Venida.</p>
+
+    <div class="verse-block reveal" onclick="abrirVersiculo('Colosenses 2:17')">
+      <div class="verse-ref">Colosenses 2:17 · RVR1960</div>
+      <div class="verse-text">«Todo lo cual es sombra de lo que ha de venir; pero el cuerpo es de Cristo.»</div>
+      <div class="verse-click-hint">CLIC PARA LEER EN BIBLEGATEWAY ↗</div>
+    </div>
+
+    <p class="reveal">Las fiestas no apuntan, en última instancia, a eventos históricos abstractos: apuntan a una <strong>Persona</strong>. El Señor Jesucristo es la Pascua sacrificada, el Pan sin levadura sepultado, la Primicia resucitada, el Derramador del Espíritu en Pentecostés, el que viene al son de la trompeta final, el Sumo Sacerdote del Yom Kipur eterno y el Rey de los Tabernáculos mileniales.</p>
+
+    <div class="verse-block reveal" onclick="abrirVersiculo('Apocalipsis 22:12')">
+      <div class="verse-ref">Apocalipsis 22:12 · RVR1960</div>
+      <div class="verse-text">«He aquí yo vengo pronto, y mi galardón conmigo, para recompensar a cada uno según sea su obra.»</div>
+      <div class="verse-click-hint">CLIC PARA LEER EN BIBLEGATEWAY ↗</div>
+    </div>
+
+    <div class="maranatha reveal">
+      <div class="maranatha-text">MARANATHA</div>
+      <p class="maranatha-sub">VEN, SEÑOR JESÚS · APOCALIPSIS 22:20</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================== FOOTER -->
+<footer>
+  <div class="footer-logo">L·23</div>
+  <div class="footer-name">LEVÍTICO 23</div>
+  <div class="footer-links">
+    <a href="https://www.biblegateway.com/passage/?search=Levítico+23&version=RVR1960" target="_blank" rel="noopener">Leer Levítico 23 completo ↗</a>
+    <a href="https://www.pdva.org/" target="_blank" rel="noopener">Inst. Bíblico PDVA ↗</a>
+    <a href="https://harvestbu.com/" target="_blank" rel="noopener">Harvest Bautista ↗</a>
+    <a href="#hero">Volver arriba ↑</a>
+  </div>
+  <p style="font-family:var(--font-body);font-size:0.95rem;color:var(--gris-azul);margin:16px auto;max-width:600px;">
+    Todas las referencias bíblicas en Reina-Valera 1960 · Haz clic en cualquier versículo para leerlo en BibleGateway
+  </p>
+  <p style="font-family:var(--font-mono);font-size:0.6rem;letter-spacing:3px;color:var(--gris-azul);margin-top:8px;">
+    DISPENSACIONALISMO CLÁSICO · HACEMOS TEOLOGÍA · Soli Deo Gloria
+  </p>
+  <p class="footer-copy">LEVÍTICO23 · GITHUB PAGES / VERCEL · © 2025</p>
+</footer>
+
+<!-- ===================================================== JAVASCRIPT -->
+<script>
+  // BibleGateway RVR1960 opener
+  function abrirVersiculo(ref) {
+    var encoded = encodeURIComponent(ref.trim());
+    var url = 'https://www.biblegateway.com/passage/?search=' + encoded + '&version=RVR1960';
+    window.open(url, '_blank', 'noopener,noreferrer');
+  }
+
+  // Assign click to all verse-blocks that don't have onclick
+  document.querySelectorAll('.verse-block').forEach(function(block) {
+    if (!block.getAttribute('onclick')) {
+      var refEl = block.querySelector('.verse-ref');
+      if (refEl) {
+        var raw = refEl.textContent.replace('· RVR1960','').replace('RVR1960','').trim();
+        block.addEventListener('click', function() { abrirVersiculo(raw); });
+      }
+    }
+    block.style.cursor = 'pointer';
+  });
+
+  // Scroll reveal
+  var observer = new IntersectionObserver(function(entries) {
+    entries.forEach(function(e) {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.07 });
+
+  document.querySelectorAll('.reveal').forEach(function(el) { observer.observe(el); });
+
+  // Active nav link highlight
+  var sections = document.querySelectorAll('section[id], div[id="intervalo"]');
+  var navLinks = document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll', function() {
+    var scrollY = window.scrollY + 100;
+    sections.forEach(function(sec) {
+      if (sec.offsetTop <= scrollY && sec.offsetTop + sec.offsetHeight > scrollY) {
+        navLinks.forEach(function(a) { a.style.color = ''; });
+        var active = document.querySelector('.nav-links a[href="#' + sec.id + '"]');
+        if (active) active.style.color = 'var(--celeste)';
+      }
+    });
+  });
+</script>
+</body>
+</html>
